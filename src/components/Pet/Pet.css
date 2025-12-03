@@ -1,0 +1,57 @@
+.pet-container {
+  max-width: 600px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #4a90e2;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.pet-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #4a90e2;
+  text-align: center;
+}
+
+.pet-header h2 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 2em;
+}
+
+.pet-content {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.pet-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex: 0 0 auto;
+  max-width: 50%;
+  overflow: hidden;
+}
+
+.pet-image {
+  max-width: 100%;
+  max-height: 500px;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  display: block;
+}
+
+
